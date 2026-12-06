@@ -20,9 +20,6 @@ Score = `0.10 × Recall@20(clics) + 0.30 × Recall@20(carts) + 0.60 × Recall@20
 Taille de la validation : 50 000 sessions (48 722 avec réponse pour les clics, 10 818 pour les carts, 5 514 pour les orders).
 Seul l'écart avant/après est directement comparable : le score local diffère du score Kaggle (autre période, matrices sur la moitié des sessions).
 
-## Paramètres retenus
-
-Voir [`best_params.json`](best_params.json).
 
 ## Fichiers
 
