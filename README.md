@@ -52,7 +52,7 @@ Le plus gros gain porte sur les clics : proposer aussi des articles déjà vus d
 | orders | all | 4 | 2 | 1.0 | 30 |
 
 Le réglage a retenu la matrice `all` pour les trois types : la matrice `buys` n'est donc pas utilisée dans la soumission finale.
-Fichier complet : [`results/best_params.json`](results/best_params.json).
+
 
 ## Contenu du dépôt
 
