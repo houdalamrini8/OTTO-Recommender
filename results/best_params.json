@@ -1,5 +1,0 @@
-{
-  "clicks": {"mat": "all", "bonus": 0.5, "boost": 1.0, "alpha": 1.0, "hist": 20},
-  "carts":  {"mat": "all", "bonus": 4,   "boost": 1.0, "alpha": 1.0, "hist": 20},
-  "orders": {"mat": "all", "bonus": 4,   "boost": 2,   "alpha": 1.0, "hist": 30}
-}
